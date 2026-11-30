@@ -7,3 +7,4 @@ coverage/
 .env*
 !.env.example
 .skillspark-assessment-keys.json
+firebase-applet-config.json
